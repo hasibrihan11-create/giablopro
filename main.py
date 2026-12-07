@@ -62,8 +62,8 @@ from Crypto.Util.Padding import pad, unpad
 import httpx
 from protobuf_decoder.protobuf_decoder import Parser
 
-import ZXEFF_pb2
-import ZXETeam_pb2
+import ZXFF_pb2
+import ZXTeam_pb2
 import thunderFF_pb2
 import StartMatch_pb2
 import reqClan_pb2
